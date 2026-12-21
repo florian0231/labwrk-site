@@ -61,6 +61,7 @@ html,body{margin:0;background:#ffffff}body{-webkit-font-smoothing:antialiased}
 
 #labwrk-catalog .lw-cupholder-photo{background:#eeeeee}
 #labwrk-catalog .lw-cupholder-photo img{inset:0;width:100%;height:100%;object-fit:contain}
+#labwrk-catalog .lw-overview a[href="/products/getraenkehalter-e46/"] .lw-cupholder-photo img{object-fit:cover;object-position:50% 60%}
 #labwrk-catalog .lw-detail-photo.lw-cupholder-photo{height:auto;aspect-ratio:4/5;max-height:620px;cursor:default}
 #labwrk-catalog .lw-buy{display:inline-flex;align-items:center;min-height:44px;margin-top:20px;padding:12px 18px;background:var(--lw-fg);color:var(--lw-bg);font-family:"Inter Tight",Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:.06em;text-decoration:none}
 #labwrk-catalog .lw-buy:hover{opacity:.8}
